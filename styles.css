@@ -1,0 +1,364 @@
+body { background-color: #f3efe7; font-family: 'Segoe UI', sans-serif; margin: 0; }
+    a { text-decoration: none; }
+    .top-bar {
+      font-size: 14px;
+      background: #fff;
+      padding: 6px 20px;
+    }
+    .top-bar a {
+      color: #333;
+      margin-right: 15px;
+    }
+    /* Stack top-bar items vertically on xs */
+    @media (max-width: 575.98px) {
+      .top-bar {
+        flex-wrap: wrap;
+        justify-content: center !important;
+        gap: 8px;
+        font-size: 13px;
+      }
+      .top-bar a {
+        margin-right: 10px;
+        font-weight: 500;
+      }
+      .top-bar i {
+        margin-left: 0 !important;
+        margin-right: 8px;
+      }
+    }
+
+    .main-nav, .product-categories {
+      background: #fff;
+      border-top: 1px solid #eee;
+      border-bottom: 1px solid #eee;
+      padding: 10px 0;
+      text-align: center;
+      flex-wrap: wrap;
+    }
+    .main-nav a, .product-categories a {
+      color: #555;
+      margin: 0 12px;
+      font-weight: 500;
+      white-space: nowrap;
+      font-size: 14px;
+    }
+    /* Reduce margin on smaller devices */
+    @media (max-width: 575.98px) {
+      .main-nav a, .product-categories a {
+        margin: 0 8px;
+        font-size: 13px;
+      }
+    }
+
+    /* Search bar styles */
+    .search-bar input {
+      border-radius: 50px;
+      padding-left: 40px;
+      height: 38px;
+      font-size: 14px;
+    }
+    .search-icon {
+      position: absolute;
+      left: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #999;
+      font-size: 18px;
+      pointer-events: none;
+    }
+
+    /* Hero */
+    .hero {
+      background: #f9e8d6;
+      padding: 60px 0 40px;
+    }
+    .Weekend{
+      font-size: large;
+    }
+    .hero h1 {
+      font-size: 48px;
+      font-weight: bold;
+      line-height: 1.3;
+    }
+    .hero p {
+      font-size: 1.5rem;
+      color: #555;
+      max-width: 420px;
+    }
+    .btn-shop-now {
+      background-color: #000;
+      color: #fff;
+      border-radius: 50px;
+      padding: 10px 30px;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+    }
+    .btn-shop-now:hover {
+      background-color: #333;
+      color: #fff;
+    }
+    /* Responsive hero text and padding */
+    @media (max-width: 767.98px) {
+      .hero h1 {
+        font-size: 36px;
+      }
+      .hero p {
+        font-size: 16px;
+        max-width: 100%;
+      }
+      .hero {
+        padding: 40px 15px;
+      }
+    }
+    @media (max-width: 575.98px) {
+      .hero h1 {
+        font-size: 28px;
+      }
+      .btn-shop-now {
+        padding: 8px 24px;
+        font-size: 14px;
+      }
+    }
+
+    /* Product card */
+.product-card {
+        background-color: #fff;
+        border-radius: 16px;
+        padding: 16px;
+        transition: all 0.3s ease;
+        box-shadow: 0 0 0 transparent;
+      }
+      .product-card:hover {
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.1);
+        transform: translateY(-4px);
+      }
+
+      .product-image {
+        width: 100%;
+        height: 160px;
+        object-fit: contain;
+        margin-bottom: 12px;
+      }
+      .below-image-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 12px;
+      }
+
+      .rating {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        font-size: 14px;
+        color: #666;
+      }
+      .rating i {
+        color: #f8b400;
+      }
+
+      .cart-circle {
+        width: 48px;
+        height: 48px;
+        background-color: #ffe97f;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+      }
+      .cart-circle i {
+        font-size: 20px;
+        color: #000;
+      }
+
+      .product-title {
+        font-size: 15px;
+        font-weight: 500;
+        color: #111;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        margin-bottom: 6px;
+      }
+
+      .price-row {
+        display: flex;
+        gap: 8px;
+        font-size: 14px;
+      }
+
+      .price {
+        font-weight: 600;
+        color: #000;
+        font-size: 16px;
+      }
+      .old-price {
+        color: #999;
+        text-decoration: line-through;
+      }
+      .discount {
+        color: #6c757d;
+      }
+
+      .section-title {
+        font-size: 20px;
+        font-weight: 600;
+      }
+    /* Smaller font on small devices */
+    @media (max-width: 575.98px) {
+      .product-price {
+        font-size: 14px;
+      }
+      .product-old-price {
+        font-size: 12px;
+      }
+    }
+
+
+    .deal-img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 16px;
+    }
+
+    .deal-text {
+      font-size: 2.1rem;
+      font-weight: 700;
+    }
+
+    .deal-subtext {
+      color: #666;
+      font-size: 2rem;
+    }
+
+    .timer-container {
+      background-color: #fff6ec;
+      border-radius: 20px;
+      padding: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .timer-circle {
+      background: #fff;
+      border-radius: 50%;
+      padding: 10px 14px;
+      font-weight: bold;
+      font-size: 1rem;
+      margin-right: 6px;
+      display: inline-block;
+    }
+    .shop-btn {
+      background-color: #f7c948;
+      color: #000;
+      border: none;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+    @media (max-width: 768px) {
+      .timer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+      }
+    }
+    /* Testimonial */
+    .testimonial {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      font-size: 15px;
+      color: #333;
+    }
+    .testimonial strong {
+      margin-top: 12px;
+      color: #000;
+      font-weight: 600;
+    }
+
+    /* Footer */
+    .footer-section {
+      background-color: #fff;
+      padding: 40px 0;
+    }
+    .footer-links a {
+      display: block;
+      color: #555;
+      margin-bottom: 8px;
+      font-size: 14px;
+      transition: color 0.3s ease;
+    }
+    .footer-links a:hover {
+      color: #000;
+      text-decoration: underline;
+    }
+    .footer-bottom {
+      background: #e4e2de;
+      padding: 10px;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    /* Icon box & Explore card */
+    .icon-box, .explore-card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 12px;
+    }
+    .icon-box i {
+      color: #000;
+    }
+
+    /* Search bar container adjustments */
+    @media (max-width: 575.98px) {
+      .search-bar {
+        flex-grow: 1;
+        max-width: 100%;
+      }
+      .search-bar input {
+        font-size: 13px;
+      }
+    }
+
+    /* Header container for logo/search/signin on small */
+    @media (max-width: 575.98px) {
+      .container.py-3.d-flex.align-items-center.justify-content-between {
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .container.py-3.d-flex.align-items-center.justify-content-between > div {
+        flex: 1 1 100%;
+        text-align: center;
+      }
+      .container.py-3.d-flex.align-items-center.justify-content-between > div:nth-child(2) {
+        order: 3;
+      }
+      .container.py-3.d-flex.align-items-center.justify-content-between > div:nth-child(3) {
+        order: 2;
+      }
+      .container.py-3.d-flex.align-items-center.justify-content-between > div:nth-child(1) {
+        order: 1;
+      }
+      .d-flex.align-items-center.gap-3 i {
+        font-size: 20px;
+      }
+      .d-flex.align-items-center.gap-3 a {
+        font-size: 14px;
+      }
+    }         
